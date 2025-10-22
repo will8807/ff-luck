@@ -1,0 +1,48 @@
+openapi: 3.0.0
+info:
+  title: Fantasy Luck Score API (Data Contract)
+  version: 1.0.0
+  description: Contract for CSV/JSON data interchange between Python backend and static frontend for fantasy luck scores.
+paths:
+  /luck-scores:
+    get:
+      summary: Get all luck scores for a season
+      responses:
+        '200':
+          description: Luck scores data
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: '#/components/schemas/LuckRecord'
+components:
+  schemas:
+    LuckRecord:
+      type: object
+      properties:
+        owner_id:
+          type: string
+        week:
+          type: integer
+        points_scored:
+          type: number
+        opponent_owner_id:
+          type: string
+        opponent_points:
+          type: number
+        weekly_luck:
+          type: number
+        weekly_luck_normalized:
+          type: number
+        cumulative_luck:
+          type: number
+      required:
+        - owner_id
+        - week
+        - points_scored
+        - opponent_owner_id
+        - opponent_points
+        - weekly_luck
+        - weekly_luck_normalized
+        - cumulative_luck

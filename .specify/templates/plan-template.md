@@ -31,7 +31,13 @@
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+Gates determined based on `.specify/memory/constitution.md` and MUST verify:
+
+- A linked `spec.md` exists and includes prioritized user stories and success criteria.
+- For each P1 story, at least one test (unit/contract/integration as applicable) is
+  present and authored before implementation (FAILs initially).
+- Public contract changes include a contract test and a migration note.
+- CI gates required by the constitution (contract/integration) are identified.
 
 ## Project Structure
 

@@ -1,0 +1,42 @@
+[
+  {
+    "owner_id": "A",
+    "week": 1,
+    "points_scored": 120,
+    "opponent_owner_id": "B",
+    "opponent_points": 150,
+    "weekly_luck": -1,
+    "weekly_luck_normalized": -0.333,
+    "cumulative_luck": -1
+  },
+  {
+    "owner_id": "B",
+    "week": 1,
+    "points_scored": 150,
+    "opponent_owner_id": "A",
+    "opponent_points": 120,
+    "weekly_luck": 1,
+    "weekly_luck_normalized": 0.333,
+    "cumulative_luck": 1
+  },
+  {
+    "owner_id": "C",
+    "week": 1,
+    "points_scored": 90,
+    "opponent_owner_id": "D",
+    "opponent_points": 80,
+    "weekly_luck": 1,
+    "weekly_luck_normalized": 0.333,
+    "cumulative_luck": 1
+  },
+  {
+    "owner_id": "D",
+    "week": 1,
+    "points_scored": 80,
+    "opponent_owner_id": "C",
+    "opponent_points": 90,
+    "weekly_luck": -1,
+    "weekly_luck_normalized": -0.333,
+    "cumulative_luck": -1
+  }
+]

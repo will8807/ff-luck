@@ -26,7 +26,9 @@
 
 **Why this priority**: [Explain the value and why it has this priority level]
 
-**Independent Test**: [Describe how this can be tested independently - e.g., "Can be fully tested by [specific action] and delivers [specific value]"]
+**Independent Test (REQUIRED, authored before implementation)**: Provide at least one
+testable acceptance criterion (unit/contract/integration) that can be executed in CI.
+The test MUST fail initially to satisfy the Test-First principle.
 
 **Acceptance Scenarios**:
 

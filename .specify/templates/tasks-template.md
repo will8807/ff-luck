@@ -8,7 +8,9 @@ description: "Task list template for feature implementation"
 **Input**: Design documents from `/specs/[###-feature-name]/`
 **Prerequisites**: plan.md (required), spec.md (required for user stories), research.md, data-model.md, contracts/
 
-**Tests**: The examples below include test tasks. Tests are OPTIONAL - only include them if explicitly requested in the feature specification.
+**Tests**: The examples below include test tasks. Per the project constitution, tests for P1 stories are MANDATORY
+and MUST be authored before implementation (they should fail initially). Include unit, contract, or integration
+tests as required by the acceptance criteria in the spec.
 
 **Organization**: Tasks are grouped by user story to enable independent implementation and testing of each story.
 
@@ -77,7 +79,8 @@ Examples of foundational tasks (adjust based on your project):
 
 **Goal**: [Brief description of what this story delivers]
 
-**Independent Test**: [How to verify this story works on its own]
+**Independent Test (REQUIRED, authored before implementation)**: [How to verify this story works on its own - provide at
+least one test that can run in CI and should fail before implementation begins]
 
 ### Tests for User Story 1 (OPTIONAL - only if tests requested) ⚠️
 
